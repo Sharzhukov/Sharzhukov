@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="300" viewBox="0 0 1056 300" role="img" aria-label="Sharzhukov — software development and information security">
+  <title>Sharzhukov — software development and information security</title>
+  <defs><linearGradient id="bg"><stop stop-color="#23121b"/><stop offset="1" stop-color="#3b1b2b"/></linearGradient><pattern id="mesh" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#c97598" opacity=".4"/></pattern></defs>
+  <rect x="1" y="1" width="1054" height="298" rx="24" fill="url(#bg)" stroke="#77445a" stroke-width="2"/>
+  <path d="M688 19h326a22 22 0 0 1 22 22v218a22 22 0 0 1-22 22H620z" fill="url(#mesh)"/>
+  <g transform="translate(830 152)" fill="none" stroke="#c97598" stroke-width="1.4">
+    <circle r="109" opacity=".52"/><circle r="88" stroke-dasharray="2 7"/><circle r="67" opacity=".56"/>
+    <ellipse rx="119" ry="35" transform="rotate(-31)"/><ellipse rx="119" ry="35" transform="rotate(31)"/>
+    <path d="M-16 0h32m-16-16v32"/><circle cx="76" cy="-60" r="5" fill="#fab2cd"/><circle cx="-87" cy="44" r="4" fill="#fab2cd"/>
+  </g>
+  <path d="M53 63h39" stroke="#fab2cd" stroke-width="5" stroke-linecap="round"/>
+  <text x="49" y="150" fill="#ffebf2" font-family="Georgia,serif" font-size="82" font-weight="bold">Sharzhukov</text>
+  <g fill="#e8b5c7" font-family="Verdana,sans-serif" font-size="26"><text x="54" y="198">Software development</text><text x="54" y="238">Information security</text></g>
+</svg>

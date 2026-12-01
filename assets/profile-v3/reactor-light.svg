@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="162" viewBox="0 0 500 162" role="img" aria-label="ReactorSimulator — Interactive 3D simulation">
+  <title>ReactorSimulator — Interactive 3D simulation</title>
+  <rect x="1" y="1" width="498" height="160" rx="17" fill="#fff5f7" stroke="#dfb8c5" stroke-width="2"/>
+  <path d="M18 23v115" stroke="#b56481" stroke-width="3" stroke-linecap="round"/>
+  <rect x="416" y="19" width="63" height="62" rx="13" fill="#f5dce5"/>
+  <path transform="translate(428 31)" d="M18 4v31M4 12l29 16M4 28l29-16M7 7l3 3m17 20 3 3" stroke="#8e3257" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="32" y="49" fill="#491425" font-family="Georgia,serif" font-size="31" font-weight="bold">ReactorSimulator</text>
+  <g font-family="Verdana,sans-serif"><text x="33" y="78" fill="#8e3257" font-size="17" font-weight="bold">Interactive 3D simulation</text><text x="33" y="102" fill="#70334a" font-size="14">Explore a virtual power plant</text><rect x="32" y="116" width="233" height="28" rx="14" fill="#efd0dd"/><text x="43" y="135" fill="#491425" font-size="13">Rust · Bevy</text></g>
+  <path d="M447 132h20m-6-6 6 6-6 6" fill="none" stroke="#8e3257" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
