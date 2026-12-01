@@ -45,12 +45,6 @@
   <img src="https://raw.githubusercontent.com/Sharzhukov/Sharzhukov/output/github-snake.svg?v=burgundy" alt="GitHub contribution activity" width="1100">
 </picture>
 
-
-<p align="center">
-<a href="https://github.com/Sharzhukov?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v5/link-repositories-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v5/link-repositories-light.svg"><img src="./assets/profile-v5/link-repositories-light.svg" alt="All repositories" width="208"></picture></a>&nbsp;
-<a href="https://github.com/Sharzhukov/NetControl/pulls"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v5/link-pull-requests-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v5/link-pull-requests-light.svg"><img src="./assets/profile-v5/link-pull-requests-light.svg" alt="NetControl pull requests" width="208"></picture></a>
-</p>
-
 ---
 
 <p align="center">
