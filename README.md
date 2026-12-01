@@ -1,11 +1,5 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/hero-light.svg"><img src="./assets/profile-v3/hero-light.svg" alt="Sharzhukov · Software development and information security" width="1056"></picture>
 
-<p align="center">
-<a href="#project-gallery"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v5/link-projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v5/link-projects-light.svg"><img src="./assets/profile-v5/link-projects-light.svg" alt="Projects" width="208"></picture></a>&nbsp;
-<a href="#workbench"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v5/link-workbench-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v5/link-workbench-light.svg"><img src="./assets/profile-v5/link-workbench-light.svg" alt="Workbench" width="208"></picture></a>&nbsp;
-<a href="#contributions"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v5/link-activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v5/link-activity-light.svg"><img src="./assets/profile-v5/link-activity-light.svg" alt="Activity" width="208"></picture></a>
-</p>
-
 <a name="project-gallery"></a>
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v4/projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v4/projects-light.svg"><img src="./assets/profile-v4/projects-light.svg" width="1056" alt="Project gallery"></picture></h2>
 
