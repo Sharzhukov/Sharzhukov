@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="177" viewBox="0 0 840 177" role="img" aria-labelledby="title desc">
+  <title id="title">C++ and Rust</title>
+  <desc id="desc">C++: Object lifetimes, STL, threads. Tessera: Parser, AST, math visualization. NetControl: SOCKS5 proxy with latency and bandwidth controls. ReactorSimulator: 3D simulator built with Rust and Bevy</desc>
+  <rect x="1" y="1" width="838" height="175" rx="13" fill="#fff5f7" stroke="#dfb8c5" stroke-width="2"/>
+  <g font-family="DejaVu Sans Mono,Consolas,monospace" font-size="19">
+    <rect x="12" y="12" width="816" height="36" rx="6" fill="#f5dce5"/>
+    <text x="25" y="36" fill="#8e3257" font-weight="bold">C++</text>
+    <text x="238" y="36" fill="#491425">Object lifetimes, STL, threads</text>
+    <rect x="12" y="51" width="816" height="36" rx="6" fill="#fff5f7"/>
+    <text x="25" y="75" fill="#8e3257" font-weight="bold">Tessera</text>
+    <text x="238" y="75" fill="#491425">Parser, AST, math visualization</text>
+    <rect x="12" y="90" width="816" height="36" rx="6" fill="#f5dce5"/>
+    <text x="25" y="114" fill="#8e3257" font-weight="bold">NetControl</text>
+    <text x="238" y="114" fill="#491425">SOCKS5 proxy with latency and bandwidth controls</text>
+    <rect x="12" y="129" width="816" height="36" rx="6" fill="#fff5f7"/>
+    <text x="25" y="153" fill="#8e3257" font-weight="bold">ReactorSimulator</text>
+    <text x="238" y="153" fill="#491425">3D simulator built with Rust and Bevy</text>
+  </g>
+</svg>

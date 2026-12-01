@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="177" viewBox="0 0 840 177" role="img" aria-labelledby="title desc">
+  <title id="title">Tools</title>
+  <desc id="desc">Languages: C++, Rust, C, C#, PHP. Build / IDE: CMake, Git, .NET, VS Code, Visual Studio. Platforms: Arch Linux, macOS, Windows, Arduino. Design: Illustrator, Photoshop</desc>
+  <rect x="1" y="1" width="838" height="175" rx="13" fill="#23121b" stroke="#77445a" stroke-width="2"/>
+  <g font-family="DejaVu Sans Mono,Consolas,monospace" font-size="19">
+    <rect x="12" y="12" width="816" height="36" rx="6" fill="#3b1b2b"/>
+    <text x="25" y="36" fill="#fab2cd" font-weight="bold">Languages</text>
+    <text x="238" y="36" fill="#ffebf2">C++, Rust, C, C#, PHP</text>
+    <rect x="12" y="51" width="816" height="36" rx="6" fill="#23121b"/>
+    <text x="25" y="75" fill="#fab2cd" font-weight="bold">Build / IDE</text>
+    <text x="238" y="75" fill="#ffebf2">CMake, Git, .NET, VS Code, Visual Studio</text>
+    <rect x="12" y="90" width="816" height="36" rx="6" fill="#3b1b2b"/>
+    <text x="25" y="114" fill="#fab2cd" font-weight="bold">Platforms</text>
+    <text x="238" y="114" fill="#ffebf2">Arch Linux, macOS, Windows, Arduino</text>
+    <rect x="12" y="129" width="816" height="36" rx="6" fill="#23121b"/>
+    <text x="25" y="153" fill="#fab2cd" font-weight="bold">Design</text>
+    <text x="238" y="153" fill="#ffebf2">Illustrator, Photoshop</text>
+  </g>
+</svg>

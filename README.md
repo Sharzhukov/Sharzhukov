@@ -1,14 +1,10 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/hero-light.svg"><img src="./assets/profile-v3/hero-light.svg" alt="Sharzhukov · Software development and information security" width="1056"></picture>
 
 <p align="center">
-<a href="#project-gallery"><strong>Projects</strong></a> ·
-<a href="#workbench"><strong>Workbench</strong></a> ·
-<a href="#contributions"><strong>Activity</strong></a> ·
-<a href="https://sharzhukov.com"><strong>Portfolio ↗</strong></a> ·
-<a href="https://t.me/sharzhukov"><strong>Telegram ↗</strong></a>
+<a href="#project-gallery"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v5/link-projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v5/link-projects-light.svg"><img src="./assets/profile-v5/link-projects-light.svg" alt="Projects" width="208"></picture></a>&nbsp;
+<a href="#workbench"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v5/link-workbench-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v5/link-workbench-light.svg"><img src="./assets/profile-v5/link-workbench-light.svg" alt="Workbench" width="208"></picture></a>&nbsp;
+<a href="#contributions"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v5/link-activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v5/link-activity-light.svg"><img src="./assets/profile-v5/link-activity-light.svg" alt="Activity" width="208"></picture></a>
 </p>
-
-I build tools and simulations across **systems programming, games, web platforms, and APIs**. My security interests include networking and applied cryptography.
 
 <a name="project-gallery"></a>
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v4/projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v4/projects-light.svg"><img src="./assets/profile-v4/projects-light.svg" width="1056" alt="Project gallery"></picture></h2>
@@ -27,28 +23,16 @@ I build tools and simulations across **systems programming, games, web platforms
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v4/workbench-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v4/workbench-light.svg"><img src="./assets/profile-v4/workbench-light.svg" width="1056" alt="Workbench"></picture></h2>
 
 <details open>
-<summary><strong>C++ and interactive simulations</strong></summary>
+<summary><strong>C++ and Rust</strong></summary>
 
-I’m studying object lifetimes, the STL, and concurrency. [Tessera](https://github.com/Sharzhukov/Tessera) is where parsing and expression evaluation meet visualization. [WithLand](https://github.com/Sharzhukov/WithLand) explores turn-based systems and resource management.
-
-</details>
-
-<details open>
-<summary><strong>Rust and network behavior</strong></summary>
-
-[NetControl](https://github.com/Sharzhukov/NetControl#readme) lets you try different latency, jitter, and bandwidth profiles with a SOCKS5-aware client. [ReactorSimulator](https://github.com/Sharzhukov/ReactorSimulator) explores interactive 3D simulation in Bevy.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v5/cpp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v5/cpp-light.svg"><img src="./assets/profile-v5/cpp-light.svg" alt="C++: Object lifetimes, STL, threads. Tessera: Parser, AST, math visualization. NetControl: SOCKS5 proxy with latency and bandwidth controls. ReactorSimulator: 3D simulator built with Rust and Bevy" width="840"></picture>
 
 </details>
 
 <details open>
-<summary><strong>Tools and other experiments</strong></summary>
+<summary><strong>Tools</strong></summary>
 
-**Languages** · C++ · Rust · C · C# · PHP  
-**Build and development** · CMake · Git · .NET · VS Code · Visual Studio  
-**Platforms** · Arch Linux · macOS · Windows · Arduino  
-**Design** · Illustrator · Photoshop
-
-**MetaMesh** is an experimental encryption and networking project. [ClashCloud](https://clashcloud.dev) is my software development hub.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v5/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v5/stack-light.svg"><img src="./assets/profile-v5/stack-light.svg" alt="Languages: C++, Rust, C, C#, PHP. Build / IDE: CMake, Git, .NET, VS Code, Visual Studio. Platforms: Arch Linux, macOS, Windows, Arduino. Design: Illustrator, Photoshop" width="840"></picture>
 
 </details>
 
@@ -62,7 +46,10 @@ I’m studying object lifetimes, the STL, and concurrency. [Tessera](https://git
 </picture>
 
 
-[Browse all repositories](https://github.com/Sharzhukov?tab=repositories) · [View NetControl pull requests](https://github.com/Sharzhukov/NetControl/pulls)
+<p align="center">
+<a href="https://github.com/Sharzhukov?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v5/link-repositories-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v5/link-repositories-light.svg"><img src="./assets/profile-v5/link-repositories-light.svg" alt="All repositories" width="208"></picture></a>&nbsp;
+<a href="https://github.com/Sharzhukov/NetControl/pulls"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v5/link-pull-requests-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v5/link-pull-requests-light.svg"><img src="./assets/profile-v5/link-pull-requests-light.svg" alt="NetControl pull requests" width="208"></picture></a>
+</p>
 
 ---
 
@@ -70,11 +57,4 @@ I’m studying object lifetimes, the STL, and concurrency. [Tessera](https://git
 <a href="https://sharzhukov.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v4/portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v4/portfolio-light.svg"><img src="./assets/profile-v4/portfolio-light.svg" width="208" alt="Portfolio"></picture></a>&nbsp;
 <a href="https://t.me/sharzhukov"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v4/telegram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v4/telegram-light.svg"><img src="./assets/profile-v4/telegram-light.svg" width="208" alt="Telegram"></picture></a>&nbsp;
 <a href="https://clashcloud.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v4/clashcloud-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v4/clashcloud-light.svg"><img src="./assets/profile-v4/clashcloud-light.svg" width="208" alt="ClashCloud"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/SharzhukovLab">Sharzhukov Lab</a> ·
-<a href="https://t.me/sharzhukovLab">Lab on Telegram</a> ·
-<a href="https://github.com/ClashCloudDev">ClashCloud on GitHub</a> ·
-<a href="https://t.me/ClashCloudDev">ClashCloud on Telegram</a>
 </p>

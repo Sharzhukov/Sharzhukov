@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="45" viewBox="0 0 208 45" role="img" aria-label="Workbench">
+  <rect x="1" y="1" width="206" height="43" rx="10" fill="#23121b" stroke="#77445a" stroke-width="2"/>
+  <path d="m16 18 5 5-5 5m9 0h6" fill="none" stroke="#fab2cd" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="42" y="28" fill="#ffebf2" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="15">Workbench</text>
+</svg>
