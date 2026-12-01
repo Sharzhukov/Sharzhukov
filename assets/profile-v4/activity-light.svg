@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="68" viewBox="0 0 1056 68" role="img" aria-label="contributions">
+  <rect x="1" y="1" width="1054" height="66" rx="13" fill="#fff5f7" stroke="#dfb8c5" stroke-width="2"/>
+  <rect x="12" y="12" width="34" height="44" rx="7" fill="#f5dce5"/>
+  <path d="m21 29 5 5-5 5m9 0h6" fill="none" stroke="#8e3257" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="59" y="32" fill="#491425" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="20" font-weight="700">contributions</text>
+  <text x="59" y="55" fill="#8e3257" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13">GitHub activity calendar</text>
+</svg>

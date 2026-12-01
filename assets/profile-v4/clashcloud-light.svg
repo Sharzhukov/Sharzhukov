@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="50" viewBox="0 0 208 50" role="img" aria-label="ClashCloud">
+  <rect x="1" y="1" width="206" height="48" rx="13" fill="#fff5f7" stroke="#dfb8c5" stroke-width="2"/>
+  <rect x="12" y="12" width="34" height="26" rx="7" fill="#f5dce5"/>
+  <path d="m21 20 5 5-5 5m9 0h6" fill="none" stroke="#8e3257" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="59" y="31" fill="#491425" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="17" font-weight="700">ClashCloud</text>
+  <path d="M176 25h13m-5-5 5 5-5 5" fill="none" stroke="#b56481" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
