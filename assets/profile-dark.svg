@@ -6,6 +6,10 @@
       <stop stop-color="#21101a"/>
       <stop offset="1" stop-color="#41152a"/>
     </linearGradient>
+    <radialGradient id="glow" cx=".83" cy=".46" r=".44">
+      <stop stop-color="#f695b1" stop-opacity=".43"/>
+      <stop offset="1" stop-color="#f695b1" stop-opacity="0"/>
+    </radialGradient>
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
       <path d="M28 0H0V28" fill="none" stroke="#9f526b" stroke-opacity=".24"/>
     </pattern>
@@ -13,8 +17,13 @@
   </defs>
   <g clip-path="url(#card)">
     <rect width="1100" height="330" fill="url(#background)"/>
+    <rect width="1100" height="330" fill="url(#glow)"/>
     <path d="M754 0h346v330H653z" fill="url(#grid)"/>
     <path d="M754 0 653 330" stroke="#9f526b" stroke-opacity=".45"/>
+    <g fill="#ffc686" opacity=".88">
+      <circle cx="900" cy="171" r="9"/><circle cx="1024" cy="123" r="3"/>
+      <circle cx="778" cy="89" r="3"/><circle cx="1033" cy="257" r="4"/>
+    </g>
     <g fill="none" stroke="#9f526b" stroke-opacity=".68">
       <path d="m842 61 134 39 31 127-125 55-89-78z"/>
       <path d="m842 61 40 221m94-182L793 204m214 23L842 61m40 221 94-182"/>
@@ -25,6 +34,7 @@
       <circle cx="1007" cy="227" r="5"/><circle cx="882" cy="282" r="5"/>
       <circle cx="793" cy="204" r="5"/>
     </g>
+    <path d="M64 284h560" stroke="#f695b1" stroke-opacity=".38"/>
     <rect x="64" y="79" width="48" height="5" rx="2.5" fill="#f695b1"/>
     <text x="60" y="174" fill="#ffe9ee" font-family="Georgia, DejaVu Serif, serif" font-size="80" font-weight="bold" letter-spacing="-2">Sharzhukov</text>
     <text x="65" y="222" fill="#efbdca" font-family="Verdana, DejaVu Sans, sans-serif" font-size="24">Software development</text>

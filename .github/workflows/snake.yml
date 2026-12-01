@@ -24,12 +24,12 @@ jobs:
     steps:
       # ─── 1. Генерация SVG ──────────────────────────────────────
       - name: Generate snake SVGs
-        uses: Platane/snk@v3
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?color_snake=FF5C1F&color_dots=#ebedf0,#ffd6bf,#ffab7f,#ff8350,#FF5C1F
-            dist/github-snake-dark.svg?color_snake=FF5C1F&color_dots=#1c1c1c,#5a2a12,#a13c15,#d14a1a,#FF5C1F
+            dist/github-snake.svg?color_snake=#8f2854&color_dots=#f7e8ed,#efbfd0,#d984a4,#b94a75,#781f46
+            dist/github-snake-dark.svg?color_snake=#ffca7f&color_dots=#291823,#673047,#a74c74,#db769c,#ffadc8
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
