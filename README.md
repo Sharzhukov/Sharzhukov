@@ -11,30 +11,24 @@
 
 <div align="center">
 
-<a href="https://github.com/Sharzhukov/Tessera"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/tessera-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/tessera-light.svg"><img src="./assets/profile-v3/tessera-light.svg" alt="Tessera — Math expression engine" width="48%"></picture></a>&nbsp;<a href="https://github.com/Sharzhukov/NetControl"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/netcontrol-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/netcontrol-light.svg"><img src="./assets/profile-v3/netcontrol-light.svg" alt="NetControl — Local network conditioning" width="48%"></picture></a>
+<a href="https://github.com/Sharzhukov/Tessera"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/tessera-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/tessera-light.svg"><img src="./assets/profile-v3/tessera-light.svg" alt="Tessera — Math expression engine" width="47%"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Sharzhukov/NetControl"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/netcontrol-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/netcontrol-light.svg"><img src="./assets/profile-v3/netcontrol-light.svg" alt="NetControl — Local network conditioning" width="47%"></picture></a>
 
-<a href="https://github.com/Sharzhukov/WithLand"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/withland-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/withland-light.svg"><img src="./assets/profile-v3/withland-light.svg" alt="WithLand — Colony survival simulator" width="48%"></picture></a>&nbsp;<a href="https://github.com/Sharzhukov/ReactorSimulator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/reactor-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/reactor-light.svg"><img src="./assets/profile-v3/reactor-light.svg" alt="ReactorSimulator — Interactive 3D simulation" width="48%"></picture></a>
+<a href="https://github.com/Sharzhukov/WithLand"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/withland-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/withland-light.svg"><img src="./assets/profile-v3/withland-light.svg" alt="WithLand — Colony survival simulator" width="47%"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Sharzhukov/ReactorSimulator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/reactor-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/reactor-light.svg"><img src="./assets/profile-v3/reactor-light.svg" alt="ReactorSimulator — Interactive 3D simulation" width="47%"></picture></a>
 
-<a href="https://github.com/Sharzhukov/wormland"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/wormland-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/wormland-light.svg"><img src="./assets/profile-v3/wormland-light.svg" alt="Wormland — 3D multiplayer game" width="48%"></picture></a>&nbsp;<a href="https://github.com/SharzhukovLab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/lab-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/lab-light.svg"><img src="./assets/profile-v3/lab-light.svg" alt="Sharzhukov Lab — Software development hub" width="48%"></picture></a>
+<a href="https://github.com/Sharzhukov/wormland"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/wormland-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/wormland-light.svg"><img src="./assets/profile-v3/wormland-light.svg" alt="Wormland — 3D multiplayer game" width="47%"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/SharzhukovLab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/lab-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/lab-light.svg"><img src="./assets/profile-v3/lab-light.svg" alt="Sharzhukov Lab — Software development hub" width="47%"></picture></a>
 
 </div>
 
 <a name="workbench"></a>
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v4/workbench-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v4/workbench-light.svg"><img src="./assets/profile-v4/workbench-light.svg" width="1056" alt="Workbench"></picture></h2>
 
-<details open>
-<summary><strong>C++ and Rust</strong></summary>
+### C++ and Rust
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v5/cpp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v5/cpp-light.svg"><img src="./assets/profile-v5/cpp-light.svg" alt="C++: Object lifetimes, STL, threads. Tessera: Parser, AST, math visualization. NetControl: SOCKS5 proxy with latency and bandwidth controls. ReactorSimulator: 3D simulator built with Rust and Bevy" width="840"></picture>
 
-</details>
-
-<details open>
-<summary><strong>Tools</strong></summary>
+### Tools
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v5/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v5/stack-light.svg"><img src="./assets/profile-v5/stack-light.svg" alt="Languages: C++, Rust, C, C#, PHP. Build / IDE: CMake, Git, .NET, VS Code, Visual Studio. Platforms: Arch Linux, macOS, Windows, Arduino. Design: Illustrator, Photoshop" width="840"></picture>
-
-</details>
 
 <a name="contributions"></a>
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v4/activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v4/activity-light.svg"><img src="./assets/profile-v4/activity-light.svg" width="1056" alt="Contributions"></picture></h2>
