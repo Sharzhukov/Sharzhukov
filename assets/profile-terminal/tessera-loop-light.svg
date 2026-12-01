@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="222" viewBox="0 0 840 222" role="img" aria-labelledby="title desc">
+  <title id="title">Tessera / REPL</title>
+  <desc id="desc">Tessera REPL example: launch on macOS, enter 2 + 2 * 3 and sin(pi / 2), get 8 and 1.</desc>
+  <style>
+    .line-0 { animation: reveal-0 10s steps(33, end) infinite; }
+    @keyframes reveal-0 { 0%, 2% { clip-path: inset(0 100% 0 0); } 16%, 100% { clip-path: inset(0); } }
+    .line-1 { animation: reveal-1 10s steps(11, end) infinite; }
+    @keyframes reveal-1 { 0%, 19% { clip-path: inset(0 100% 0 0); } 28%, 100% { clip-path: inset(0); } }
+    .line-2 { animation: reveal-2 10s steps(1, end) infinite; }
+    @keyframes reveal-2 { 0%, 31% { clip-path: inset(0 100% 0 0); } 32%, 100% { clip-path: inset(0); } }
+    .line-3 { animation: reveal-3 10s steps(13, end) infinite; }
+    @keyframes reveal-3 { 0%, 40% { clip-path: inset(0 100% 0 0); } 53%, 100% { clip-path: inset(0); } }
+    .line-4 { animation: reveal-4 10s steps(1, end) infinite; }
+    @keyframes reveal-4 { 0%, 56% { clip-path: inset(0 100% 0 0); } 57%, 100% { clip-path: inset(0); } }
+    .transcript { animation: reset 10s linear infinite; }
+    .indicator { animation: pulse 1.4s ease-in-out infinite alternate; }
+    @keyframes reset { 0%, 94% { opacity: 1; } 99%, 100% { opacity: 0; } }
+    @keyframes pulse { from { opacity: .4; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .transcript, .transcript text, .indicator { animation: none; clip-path: none; opacity: 1; }
+    }
+  </style>
+  <rect x="1" y="1" width="838" height="220" rx="14" fill="#fff5f7" stroke="#dfb8c5" stroke-width="2"/>
+  <path d="M15 2h810a13 13 0 0 1 13 13v35H2V15A13 13 0 0 1 15 2z" fill="#f5dce5"/>
+  <path d="M2 50h836" stroke="#dfb8c5"/>
+  <circle class="indicator" cx="25" cy="26" r="4" fill="#8e3257"/>
+  <g font-family="DejaVu Sans Mono,Consolas,monospace">
+    <text x="40" y="32" font-size="17" font-weight="bold" fill="#491425">Tessera / REPL</text>
+    <text x="815" y="32" font-size="14" text-anchor="end" fill="#8e3257">Open project ↗</text>
+    <g class="transcript" font-size="17">
+      <text class="line-0" x="24" y="83" fill="#491425">$ ./build/macos-debug/bin/tessera</text>
+      <text class="line-1" x="24" y="111" fill="#491425">> 2 + 2 * 3</text>
+      <text class="line-2" x="24" y="139" fill="#8e3257">= 8</text>
+      <text class="line-3" x="24" y="167" fill="#491425">> sin(pi / 2)</text>
+      <text class="line-4" x="24" y="195" fill="#8e3257">= 1</text>
+    </g>
+  </g>
+</svg>

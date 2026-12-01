@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="222" viewBox="0 0 840 222" role="img" aria-labelledby="title desc">
+  <title id="title">NetControl / SOCKS5</title>
+  <desc id="desc">NetControl SOCKS5 example: start the Unstable call profile, then send a request with curl in another terminal.</desc>
+  <style>
+    .line-0 { animation: reveal-0 10s steps(1, end) infinite; }
+    @keyframes reveal-0 { 0%, 2% { clip-path: inset(0 100% 0 0); } 3%, 100% { clip-path: inset(0); } }
+    .line-1 { animation: reveal-1 10s steps(51, end) infinite; }
+    @keyframes reveal-1 { 0%, 11% { clip-path: inset(0 100% 0 0); } 33%, 100% { clip-path: inset(0); } }
+    .line-2 { animation: reveal-2 10s steps(1, end) infinite; }
+    @keyframes reveal-2 { 0%, 37% { clip-path: inset(0 100% 0 0); } 38%, 100% { clip-path: inset(0); } }
+    .line-3 { animation: reveal-3 10s steps(59, end) infinite; }
+    @keyframes reveal-3 { 0%, 47% { clip-path: inset(0 100% 0 0); } 74%, 100% { clip-path: inset(0); } }
+    .transcript { animation: reset 10s linear infinite; }
+    .indicator { animation: pulse 1.4s ease-in-out infinite alternate; }
+    @keyframes reset { 0%, 94% { opacity: 1; } 99%, 100% { opacity: 0; } }
+    @keyframes pulse { from { opacity: .4; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .transcript, .transcript text, .indicator { animation: none; clip-path: none; opacity: 1; }
+    }
+  </style>
+  <rect x="1" y="1" width="838" height="220" rx="14" fill="#23121b" stroke="#77445a" stroke-width="2"/>
+  <path d="M15 2h810a13 13 0 0 1 13 13v35H2V15A13 13 0 0 1 15 2z" fill="#3b1b2b"/>
+  <path d="M2 50h836" stroke="#77445a"/>
+  <circle class="indicator" cx="25" cy="26" r="4" fill="#fab2cd"/>
+  <g font-family="DejaVu Sans Mono,Consolas,monospace">
+    <text x="40" y="32" font-size="17" font-weight="bold" fill="#ffebf2">NetControl / SOCKS5</text>
+    <text x="815" y="32" font-size="14" text-anchor="end" fill="#fab2cd">Open project ↗</text>
+    <g class="transcript" font-size="17">
+      <text class="line-0" x="24" y="83" fill="#fab2cd"># Terminal 1 · start the proxy</text>
+      <text class="line-1" x="24" y="111" fill="#ffebf2">$ ./target/release/netcontrol serve 'Unstable call'</text>
+      <text class="line-2" x="24" y="139" fill="#fab2cd"># Terminal 2 · send a request</text>
+      <text class="line-3" x="24" y="167" fill="#ffebf2">$ curl --socks5-hostname 127.0.0.1:1080 https://example.com</text>
+    </g>
+  </g>
+</svg>
