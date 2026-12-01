@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="210" viewBox="0 0 840 210" role="img" aria-labelledby="title description">
+  <title id="title">NetControl terminal example</title>
+  <desc id="description">Start the SOCKS5 proxy with ./target/release/netcontrol serve 'Unstable call'. In another terminal, run curl --socks5-hostname 127.0.0.1:1080 https://example.com.</desc>
+  <style>
+    .command { animation: reveal .25s ease-out both; }
+    .second { animation-delay: .95s; }
+    .cursor { animation: blink 1.2s step-end 4 both; animation-delay: 1.2s; }
+    @keyframes reveal { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .command, .cursor { animation: none; }
+    }
+  </style>
+  <rect x="1" y="1" width="838" height="208" rx="14" fill="#fff5f7" stroke="#dfb8c5" stroke-width="2"/>
+  <path d="M15 2h810a13 13 0 0 1 13 13v35H2V15A13 13 0 0 1 15 2z" fill="#f5dce5"/>
+  <path d="M2 50h836" stroke="#dfb8c5"/>
+  <g font-family="DejaVu Sans Mono,Consolas,monospace">
+    <text x="24" y="32" font-size="17" font-weight="bold" fill="#491425">netcontrol / shell demo</text>
+    <text x="816" y="32" font-size="14" text-anchor="end" fill="#8e3257">Open the guide ↗</text>
+    <g class="command">
+      <text x="24" y="82" font-size="14" fill="#8e3257">Start the proxy</text>
+      <text x="24" y="108" font-size="17" fill="#491425"><tspan fill="#8e3257">$</tspan> ./target/release/netcontrol serve 'Unstable call'</text>
+    </g>
+    <g class="command second">
+      <text x="24" y="149" font-size="14" fill="#8e3257">Send a request from another terminal</text>
+      <text x="24" y="176" font-size="17" fill="#491425"><tspan fill="#8e3257">$</tspan> curl --socks5-hostname 127.0.0.1:1080 https://example.com</text>
+      <rect class="cursor" x="610" y="163" width="8" height="17" rx="1" fill="#8e3257"/>
+    </g>
+  </g>
+</svg>

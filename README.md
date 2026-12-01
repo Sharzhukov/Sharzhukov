@@ -30,6 +30,10 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v5/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v5/stack-light.svg"><img src="./assets/profile-v5/stack-light.svg" alt="Languages: C++, Rust, C, C#, PHP. Build / IDE: CMake, Git, .NET, VS Code, Visual Studio. Platforms: Arch Linux, macOS, Windows, Arduino. Design: Illustrator, Photoshop" width="840"></picture>
 
+### NetControl in the terminal
+
+<a href="https://github.com/Sharzhukov/NetControl#choose-a-connection-method"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-terminal/netcontrol-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-terminal/netcontrol-light.svg"><img src="./assets/profile-terminal/netcontrol-light.svg" width="840" alt="NetControl terminal demo. View commands for starting the proxy and making a SOCKS5 request."></picture></a>
+
 <a name="contributions"></a>
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v4/activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v4/activity-light.svg"><img src="./assets/profile-v4/activity-light.svg" width="1056" alt="Contributions"></picture></h2>
 
