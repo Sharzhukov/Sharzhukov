@@ -1,0 +1,5 @@
+# Local tooling and filesystem metadata
+.codex/
+.git-sha256-backup/
+.DS_Store
+Thumbs.db
