@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="214" viewBox="0 0 960 214" role="img" aria-labelledby="title">
+  <title id="title">Alexander Sharzhukov</title>
+  <rect x="1" y="1" width="958" height="212" rx="14" fill="#fbf1e9" stroke="#d8b8ba" stroke-width="2"/>
+  <path d="M56 50H116 M56 165H906" stroke="#a76c7b" stroke-width="1.5"/>
+  <text x="54" y="114" fill="#5d1b32" font-family="Georgia, DejaVu Serif, serif" font-size="55" font-weight="600" letter-spacing="-1.5">Alexander Sharzhukov</text>
+  <text x="57" y="143" fill="#732640" font-family="ui-monospace, DejaVu Sans Mono, monospace" font-size="19">C++ / Rust</text>
+  <g transform="translate(795 52)">
+    <path d="M21 0h62v62H21z M0 21h104v62H0z" fill="none" stroke="#d8b8ba" stroke-width="1"/>
+    <path d="M0 21 21 0h31v31L21 62H0z" fill="#ecd3cf" stroke="#a76c7b" stroke-width="1.25"/>
+    <path d="M52 0h31l21 21v31H73L52 31z" fill="#9f4b65"/>
+    <path d="M104 52v31H52V62l21-10z" fill="#ecd3cf" stroke="#a76c7b" stroke-width="1.25"/>
+    <path d="M0 62h21l31-31 21 21-21 10v21H0z" fill="none" stroke="#a76c7b" stroke-width="1.25"/>
+  </g>
+</svg>

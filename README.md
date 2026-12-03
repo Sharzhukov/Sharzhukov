@@ -1,50 +1,39 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/hero-light.svg"><img src="./assets/profile-v3/hero-light.svg" alt="Sharzhukov · Software development and information security" width="1056"></picture>
+<h1><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/burgundy/cover-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/burgundy/cover-light.svg">
+  <img src="./assets/burgundy/cover-light.svg" alt="Alexander Sharzhukov · C++ and Rust" width="960">
+</picture></h1>
 
-<a name="project-gallery"></a>
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v4/projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v4/projects-light.svg"><img src="./assets/profile-v4/projects-light.svg" width="1056" alt="Project gallery"></picture></h2>
+I’m a student and I mostly write C++ and Rust. My main project is **[Tessera](https://github.com/Sharzhukov/Tessera)**, a math expression engine. I’m building the command-line version first; plotting can wait until the evaluator works.
 
-<div align="center">
+[Portfolio](https://sharzhukov.com) · [Telegram](https://t.me/sharzhukov) · [ClashCloud](https://clashcloud.dev)
 
-<a href="https://github.com/Sharzhukov/Tessera"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/tessera-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/tessera-light.svg"><img src="./assets/profile-v3/tessera-light.svg" alt="Tessera — Math expression engine" width="47%"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Sharzhukov/NetControl"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/netcontrol-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/netcontrol-light.svg"><img src="./assets/profile-v3/netcontrol-light.svg" alt="NetControl — Local network conditioning" width="47%"></picture></a>
+## Projects
 
-<a href="https://github.com/Sharzhukov/WithLand"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/withland-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/withland-light.svg"><img src="./assets/profile-v3/withland-light.svg" alt="WithLand — Colony survival simulator" width="47%"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Sharzhukov/ReactorSimulator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/reactor-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/reactor-light.svg"><img src="./assets/profile-v3/reactor-light.svg" alt="ReactorSimulator — Interactive 3D simulation" width="47%"></picture></a>
+- **[NetControl](https://github.com/Sharzhukov/NetControl)**: a local SOCKS5 proxy for testing how an app behaves with added latency or limited bandwidth. Apps have to opt in to the proxy.
+- **[WithLand](https://github.com/Sharzhukov/WithLand)**: a C++ colony simulation. I’m working on the rules for colonists and the world they live in.
+- **[wormland](https://github.com/Sharzhukov/wormland)**: a 3D multiplayer game with a separate Rust server.
+- **[ReactorSimulator](https://github.com/Sharzhukov/ReactorSimulator)**: an interactive 3D simulation built with Rust and Bevy.
 
-<a href="https://github.com/Sharzhukov/wormland"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/wormland-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/wormland-light.svg"><img src="./assets/profile-v3/wormland-light.svg" alt="Wormland — 3D multiplayer game" width="47%"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SharzhukovLab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/lab-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/lab-light.svg"><img src="./assets/profile-v3/lab-light.svg" alt="Sharzhukov Lab — Software development hub" width="47%"></picture></a>
+I use CMake for the C++ projects and GitHub Actions to build and test Tessera and WithLand on Linux, macOS, and Windows.
 
-</div>
+<details>
+<summary>Two terminal demos</summary>
 
-<a name="workbench"></a>
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v4/workbench-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v4/workbench-light.svg"><img src="./assets/profile-v4/workbench-light.svg" width="1056" alt="Workbench"></picture></h2>
+**Tessera** · The terminal animation shows the intended calculator workflow. The current CLI accepts input, but does not evaluate expressions yet.
 
-### C++ and Rust
+<a href="https://github.com/Sharzhukov/Tessera"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-terminal/tessera-loop-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-terminal/tessera-loop-light.svg">
+  <img src="./assets/profile-terminal/tessera-loop-light.svg" width="840" alt="Tessera's planned console: enter a math expression and get its result.">
+</picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v5/cpp-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v5/cpp-light.svg"><img src="./assets/profile-v5/cpp-light.svg" alt="C++: Object lifetimes, STL, threads. Tessera: Parser, AST, math visualization. NetControl: SOCKS5 proxy with latency and bandwidth controls. ReactorSimulator: 3D simulator built with Rust and Bevy" width="840"></picture>
+**NetControl** · A client is configured explicitly to use the local proxy.
 
-### Tools
+<a href="https://github.com/Sharzhukov/NetControl#choose-a-connection-method"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-terminal/netcontrol-loop-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-terminal/netcontrol-loop-light.svg">
+  <img src="./assets/profile-terminal/netcontrol-loop-light.svg" width="840" alt="NetControl: start a local SOCKS5 proxy and make a request through it.">
+</picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v5/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v5/stack-light.svg"><img src="./assets/profile-v5/stack-light.svg" alt="Languages: C++, Rust, C, C#, PHP. Build / IDE: CMake, Git, .NET, VS Code, Visual Studio. Platforms: Arch Linux, macOS, Windows, Arduino. Design: Illustrator, Photoshop" width="840"></picture>
-
-### Terminal demos
-
-Tessera's animation shows the intended calculator workflow; the current CLI accepts input but does not yet evaluate it. NetControl's example uses explicit SOCKS5 configuration.
-
-<a href="https://github.com/Sharzhukov/Tessera"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-terminal/tessera-loop-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-terminal/tessera-loop-light.svg"><img src="./assets/profile-terminal/tessera-loop-light.svg" width="840" alt="Tessera REPL concept: launch on macOS, enter 2 + 2 * 3 and sin(pi / 2), get 8 and 1."></picture></a>
-
-<a href="https://github.com/Sharzhukov/NetControl#choose-a-connection-method"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-terminal/netcontrol-loop-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-terminal/netcontrol-loop-light.svg"><img src="./assets/profile-terminal/netcontrol-loop-light.svg" width="840" alt="NetControl SOCKS5 example: start the Unstable call profile, then send a request with curl in another terminal."></picture></a>
-
-<a name="contributions"></a>
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v4/activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v4/activity-light.svg"><img src="./assets/profile-v4/activity-light.svg" width="1056" alt="Contributions"></picture></h2>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sharzhukov/Sharzhukov/output/github-snake-dark.svg?v=burgundy">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sharzhukov/Sharzhukov/output/github-snake.svg?v=burgundy">
-  <img src="https://raw.githubusercontent.com/Sharzhukov/Sharzhukov/output/github-snake.svg?v=burgundy" alt="GitHub contribution activity" width="1100">
-</picture>
-
----
-
-<p align="center">
-<a href="https://sharzhukov.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v4/portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v4/portfolio-light.svg"><img src="./assets/profile-v4/portfolio-light.svg" width="208" alt="Portfolio"></picture></a>&nbsp;
-<a href="https://t.me/sharzhukov"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v4/telegram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v4/telegram-light.svg"><img src="./assets/profile-v4/telegram-light.svg" width="208" alt="Telegram"></picture></a>&nbsp;
-<a href="https://clashcloud.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v4/clashcloud-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-v4/clashcloud-light.svg"><img src="./assets/profile-v4/clashcloud-light.svg" width="208" alt="ClashCloud"></picture></a>
-</p>
+</details>
