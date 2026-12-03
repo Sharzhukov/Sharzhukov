@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="122" viewBox="0 0 960 122" role="img" aria-labelledby="title">
+<title id="title">Tessera · Math expressions, from text to a result</title>
+<rect x="1" y="1" width="958" height="120" rx="12" fill="#24131b" stroke="#66394a" stroke-width="2"/>
+<path d="M20 20h18" stroke="#ae5a77" stroke-width="3" stroke-linecap="round"/>
+<text x="20" y="55" font-family="Georgia, DejaVu Serif, serif" font-size="30" fill="#faece8" font-weight="600">Tessera</text>
+<text x="20" y="81" font-family="system-ui, DejaVu Sans, sans-serif" font-size="15" fill="#eab8c5">Math expressions, from text to a result</text>
+<text x="20" y="105" font-family="ui-monospace, DejaVu Sans Mono, monospace" font-size="12" fill="#eab8c5">C++17 / CMake</text>
+<g transform="translate(885 34)" fill="none" stroke="#ae5a77" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h19v19H7z M28 7h19v19H28z M7 28h19v19H7z M28 28h19v19H28z"/></g>
+</svg>

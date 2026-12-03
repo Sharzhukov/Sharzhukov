@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="91" viewBox="0 0 960 91" role="img" aria-labelledby="title">
+<title id="title">10 public repositories, 5 selected projects and 3 build platforms</title>
+<rect x="1" y="1" width="958" height="89" rx="12" fill="#fbf1e9" stroke="#d8b8ba" stroke-width="2"/>
+<path d="M320 18v55m320-55v55" stroke="#d8b8ba"/>
+<text x="160" y="42" text-anchor="middle" fill="#5d1b32" font-family="Georgia, DejaVu Serif, serif" font-size="31">10</text><text x="160" y="65" text-anchor="middle" fill="#732640" font-family="system-ui, DejaVu Sans, sans-serif" font-size="16">public repositories</text><text x="480" y="42" text-anchor="middle" fill="#5d1b32" font-family="Georgia, DejaVu Serif, serif" font-size="31">5</text><text x="480" y="65" text-anchor="middle" fill="#732640" font-family="system-ui, DejaVu Sans, sans-serif" font-size="16">selected projects</text><text x="800" y="42" text-anchor="middle" fill="#5d1b32" font-family="Georgia, DejaVu Serif, serif" font-size="31">3</text><text x="800" y="65" text-anchor="middle" fill="#732640" font-family="system-ui, DejaVu Sans, sans-serif" font-size="16">build platforms</text>
+</svg>

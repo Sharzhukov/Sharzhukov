@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="465" height="122" viewBox="0 0 465 122" role="img" aria-labelledby="title">
+<title id="title">wormland · Multiplayer game and dedicated server</title>
+<rect x="1" y="1" width="463" height="120" rx="12" fill="#24131b" stroke="#66394a" stroke-width="2"/>
+<path d="M20 20h18" stroke="#ae5a77" stroke-width="3" stroke-linecap="round"/>
+<text x="20" y="55" font-family="Georgia, DejaVu Serif, serif" font-size="30" fill="#faece8" font-weight="600">wormland</text>
+<text x="20" y="81" font-family="system-ui, DejaVu Sans, sans-serif" font-size="15" fill="#eab8c5">Multiplayer game and dedicated server</text>
+<text x="20" y="105" font-family="ui-monospace, DejaVu Sans Mono, monospace" font-size="12" fill="#eab8c5">Rust / Bevy</text>
+<g transform="translate(390 34)" fill="none" stroke="#ae5a77" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h15v14h15v16h14M5 41h15V25h15V11h14"/><circle cx="27" cy="27" r="4"/></g>
+</svg>

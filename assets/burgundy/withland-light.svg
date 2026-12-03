@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="465" height="122" viewBox="0 0 465 122" role="img" aria-labelledby="title">
+<title id="title">WithLand · Turn-based colony simulator</title>
+<rect x="1" y="1" width="463" height="120" rx="12" fill="#fbf1e9" stroke="#d8b8ba" stroke-width="2"/>
+<path d="M20 20h18" stroke="#9f4b65" stroke-width="3" stroke-linecap="round"/>
+<text x="20" y="55" font-family="Georgia, DejaVu Serif, serif" font-size="30" fill="#5d1b32" font-weight="600">WithLand</text>
+<text x="20" y="81" font-family="system-ui, DejaVu Sans, sans-serif" font-size="15" fill="#732640">Turn-based colony simulator</text>
+<text x="20" y="105" font-family="ui-monospace, DejaVu Sans Mono, monospace" font-size="12" fill="#732640">C++ / raylib</text>
+<g transform="translate(390 34)" fill="none" stroke="#9f4b65" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 48h43M11 48V28l9-8 9 8v20m1 0V21l8-8 8 8v27M15 36h5m15-8h5"/></g>
+</svg>
