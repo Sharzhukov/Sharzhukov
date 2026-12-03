@@ -26,7 +26,9 @@
 
 ### Terminal demos
 
-<a href="https://github.com/Sharzhukov/Tessera"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-terminal/tessera-loop-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-terminal/tessera-loop-light.svg"><img src="./assets/profile-terminal/tessera-loop-light.svg" width="840" alt="Tessera REPL example: launch on macOS, enter 2 + 2 * 3 and sin(pi / 2), get 8 and 1."></picture></a>
+Tessera's animation shows the intended calculator workflow; the current CLI accepts input but does not yet evaluate it. NetControl's example uses explicit SOCKS5 configuration.
+
+<a href="https://github.com/Sharzhukov/Tessera"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-terminal/tessera-loop-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-terminal/tessera-loop-light.svg"><img src="./assets/profile-terminal/tessera-loop-light.svg" width="840" alt="Tessera REPL concept: launch on macOS, enter 2 + 2 * 3 and sin(pi / 2), get 8 and 1."></picture></a>
 
 <a href="https://github.com/Sharzhukov/NetControl#choose-a-connection-method"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile-terminal/netcontrol-loop-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/profile-terminal/netcontrol-loop-light.svg"><img src="./assets/profile-terminal/netcontrol-loop-light.svg" width="840" alt="NetControl SOCKS5 example: start the Unstable call profile, then send a request with curl in another terminal."></picture></a>
 
