@@ -8,14 +8,25 @@ I’m a student and I mostly write C++ and Rust. My main project is **[Tessera](
 
 [Portfolio](https://sharzhukov.com) · [Telegram](https://t.me/sharzhukov) · [ClashCloud](https://clashcloud.dev)
 
-## Projects
+## Selected projects
 
-- **[NetControl](https://github.com/Sharzhukov/NetControl)**: a local SOCKS5 proxy for testing how an app behaves with added latency or limited bandwidth. Apps have to opt in to the proxy.
-- **[WithLand](https://github.com/Sharzhukov/WithLand)**: a C++ colony simulation. I’m working on the rules for colonists and the world they live in.
-- **[wormland](https://github.com/Sharzhukov/wormland)**: a 3D multiplayer game with a separate Rust server.
-- **[ReactorSimulator](https://github.com/Sharzhukov/ReactorSimulator)**: an interactive 3D simulation built with Rust and Bevy.
+<p align="center"><a href="https://github.com/Sharzhukov/Tessera"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/burgundy/tessera-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/burgundy/tessera-light.svg"><img src="./assets/burgundy/tessera-light.svg" alt="Tessera · Math expressions, from text to a result" width="960"></picture></a></p>
+<p align="center"><a href="https://github.com/Sharzhukov/WithLand"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/burgundy/withland-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/burgundy/withland-light.svg"><img src="./assets/burgundy/withland-light.svg" alt="WithLand · Turn-based colony simulator" width="48%"></picture></a>&nbsp;<a href="https://github.com/Sharzhukov/NetControl"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/burgundy/netcontrol-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/burgundy/netcontrol-light.svg"><img src="./assets/burgundy/netcontrol-light.svg" alt="NetControl · A local proxy for testing bad networks" width="48%"></picture></a></p>
+<p align="center"><a href="https://github.com/Sharzhukov/wormland"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/burgundy/wormland-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/burgundy/wormland-light.svg"><img src="./assets/burgundy/wormland-light.svg" alt="wormland · Multiplayer game and dedicated server" width="48%"></picture></a>&nbsp;<a href="https://github.com/Sharzhukov/ReactorSimulator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/burgundy/reactor-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/burgundy/reactor-light.svg"><img src="./assets/burgundy/reactor-light.svg" alt="ReactorSimulator · Interactive 3D educational simulation" width="48%"></picture></a></p>
 
-I use CMake for the C++ projects and GitHub Actions to build and test Tessera and WithLand on Linux, macOS, and Windows.
+Tessera and WithLand are built and tested on Linux, macOS, and Windows with GitHub Actions.
+
+## GitHub activity
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/burgundy/snapshot-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/burgundy/snapshot-light.svg"><img src="./assets/burgundy/snapshot-light.svg" alt="10 public repositories, 5 selected projects, 3 build platforms" width="960"></picture>
+
+<sub>Public-repo count checked 3 December 2026.</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sharzhukov/Sharzhukov/output/github-snake-dark.svg?v=burgundy">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sharzhukov/Sharzhukov/output/github-snake.svg?v=burgundy">
+  <img src="https://raw.githubusercontent.com/Sharzhukov/Sharzhukov/output/github-snake.svg?v=burgundy" width="960" alt="Animated snake on the GitHub contributions graph">
+</picture>
 
 <details>
 <summary>Two terminal demos</summary>
