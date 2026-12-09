@@ -1,9 +1,4 @@
-# ═══════════════════════════════════════════════════════════════
-#  SHARZHUKOV · SNAKE ANIMATION
-#  Генерирует две версии змейки — для светлой и тёмной темы
-# ═══════════════════════════════════════════════════════════════
-
-name: Generate snake animation
+name: Refresh profile contribution graphics
 
 on:
   schedule:
@@ -12,32 +7,43 @@ on:
   push:
     branches:
       - main
+    paths:
+      - README.md
+      - .github/workflows/snake.yml
+      - scripts/render-contribution-city.mjs
+
+concurrency:
+  group: profile-contribution-graphics
+  cancel-in-progress: false
 
 jobs:
   generate:
-    name: Generate & publish
     runs-on: ubuntu-latest
-
     permissions:
       contents: write
-
     steps:
-      # ─── 1. Генерация SVG ──────────────────────────────────────
+      - name: Check out the renderer
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+
       - name: Generate snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?color_snake=#8f2854&color_dots=#f7e8ed,#efbfd0,#d984a4,#b94a75,#781f46
-            dist/github-snake-dark.svg?color_snake=#ffca7f&color_dots=#291823,#673047,#a74c74,#db769c,#ffadc8
+            dist/github-snake.svg?color_snake=#2858A0&color_dots=#E6ECF5,#C8D7EC,#A5BCDE,#6F91C5,#315D9D
+            dist/github-snake-dark.svg?color_snake=#B3CEFA&color_dots=#202B3C,#2E4564,#46668F,#6F94C6,#A8C6F2
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      # ─── 2. Публикация в ветку output ──────────────────────────
-      - name: Push generated files to "output" branch
+      - name: Render the contribution city in both themes
+        run: node scripts/render-contribution-city.mjs dist/github-snake.svg dist
+
+      - name: Publish four generated SVGs
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
-          target_branch: output
+          target_branch: activity-v2
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
