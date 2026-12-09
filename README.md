@@ -1,34 +1,43 @@
 <h1><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/burgundy/cover-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/burgundy/cover-light.svg">
   <img src="./assets/burgundy/cover-light.svg" alt="Alexander Sharzhukov · C++ / Rust / CLI tools" width="720">
 </picture></h1>
 
-I’m a student who mostly writes C++ and Rust. Right now I’m building **[Tessera](https://github.com/Sharzhukov/Tessera)**, a math expression engine. I’m starting with the command line; plotting can wait until the evaluator works.
+I’m Alexander, a student who builds desktop tools and small simulations. My main project is **[Tessera](https://github.com/Sharzhukov/Tessera)**: a C++ engine for turning math expressions into results. Right now I’m working on the CLI and evaluator.
 
 [Portfolio](https://sharzhukov.com) · [Telegram](https://t.me/sharzhukov) · [ClashCloud](https://clashcloud.dev)
 
 ## `$ ls ~/projects`
 
-- [**Tessera**](https://github.com/Sharzhukov/Tessera) · Math expressions, from text to a result
-- [**WithLand**](https://github.com/Sharzhukov/WithLand) · Turn-based colony simulator
-- [**NetControl**](https://github.com/Sharzhukov/NetControl) · Local proxy for testing bad networks
-- [**wormland**](https://github.com/Sharzhukov/wormland) · Multiplayer game with a dedicated server
-- [**ReactorSimulator**](https://github.com/Sharzhukov/ReactorSimulator) · Interactive 3D educational simulator
+- **[Tessera](https://github.com/Sharzhukov/Tessera)** · Math expression engine in C++ · *in development*
+- **[NetControl](https://github.com/Sharzhukov/NetControl)** · Local SOCKS5 proxy for testing apps on slow or unstable connections
+- **[WithLand](https://github.com/Sharzhukov/WithLand)** · Colony simulation prototype with an interactive raylib view
+- **[ReactorSimulator](https://github.com/Sharzhukov/ReactorSimulator)** · Educational 3D simulator with an interactive control room
+
+## `$ cat ~/toolkit`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/burgundy/snapshot-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/burgundy/snapshot-light.svg">
-  <img src="./assets/burgundy/snapshot-light.svg" alt="Tessera and WithLand build and test matrix: Linux, macOS and Windows" width="720">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-terminal/toolkit-dark.svg">
+  <img src="./assets/profile-terminal/toolkit-light.svg" alt="Languages: C++, Rust, Swift. Tools: CMake, raylib, GitHub Actions." width="720">
 </picture>
 
-## `$ tail -f ~/activity.log`
+## `$ tail ~/activity.log`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sharzhukov/Sharzhukov/output/github-snake-dark.svg?v=burgundy">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sharzhukov/Sharzhukov/output/github-snake.svg?v=burgundy">
   <img src="https://raw.githubusercontent.com/Sharzhukov/Sharzhukov/output/github-snake.svg?v=burgundy" width="720" alt="Animated snake on the GitHub contributions graph">
 </picture>
+
+<details>
+<summary><code>$ cat ci-matrix.txt</code> · Cross-platform builds</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/burgundy/snapshot-dark.svg">
+  <img src="./assets/burgundy/snapshot-light.svg" alt="Tessera and WithLand build and test matrix: Linux, macOS and Windows" width="720">
+</picture>
+
+</details>
 
 <details>
 <summary><code>$ ls ~/demos</code> · Two terminal demos</summary>
