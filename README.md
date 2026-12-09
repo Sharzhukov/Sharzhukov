@@ -2,7 +2,7 @@
 
 ## About me
 
-I’m a university student with a physics and mathematics background. I like projects where I can take an idea from a formula or a small experiment to a tool that actually runs.
+I’m a programmer and university student with a physics and mathematics background. I like projects where I can take an idea from a formula or a small experiment to a tool that actually runs.
 
 I write mainly in **C++**, use **Rust** for tools and simulations, and **Swift** for macOS apps. Right now I’m building **[Tessera](https://github.com/Sharzhukov/Tessera)**, starting with the parser and evaluator.
 
