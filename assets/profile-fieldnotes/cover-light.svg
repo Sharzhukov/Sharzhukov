@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="224" viewBox="0 0 720 224" role="img" aria-labelledby="title">
+<title id="title">Alexander Sharzhukov — Software portfolio</title>
+<defs><clipPath id="clip"><rect x="1" y="1" width="718" height="222" rx="15"/></clipPath><pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse" x="512" y="62"><path d="M44 0H0V44" fill="none" stroke="#DBE5D8"/></pattern></defs>
+<rect x="1" y="1" width="718" height="222" rx="15" fill="#F6F3E9"/>
+<g clip-path="url(#clip)" aria-hidden="true">
+<rect x="488" y="1" width="232" height="222" fill="url(#grid)"/>
+<path d="M488 1v222" stroke="#DBE5D8"/>
+<rect x="561" y="67" width="34" height="34" rx="3" fill="#96AD9B"/>
+<rect x="605" y="67" width="34" height="34" rx="3" fill="#28745E"/>
+<rect x="561" y="111" width="34" height="34" rx="3" fill="#28745E"/>
+<rect x="605" y="111" width="34" height="34" rx="3" fill="#96AD9B"/>
+<rect x="649" y="111" width="34" height="34" rx="3" fill="#96AD9B"/>
+<rect x="517" y="155" width="34" height="34" rx="3" fill="#96AD9B"/>
+<rect x="561" y="155" width="34" height="34" rx="3" fill="#96AD9B"/>
+<rect x="605" y="155" width="34" height="34" rx="3" fill="#28745E"/>
+<rect x="649" y="155" width="34" height="34" rx="3" fill="#E4A351"/>
+<rect x="605" y="199" width="34" height="34" rx="3" fill="#96AD9B"/>
+<rect x="649" y="199" width="34" height="34" rx="3" fill="#28745E"/>
+</g>
+<rect x="1" y="1" width="718" height="222" rx="15" fill="none" stroke="#80948B"/>
+<g fill="#172B2B" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-weight="700">
+<text x="34" y="110" font-size="55">Alexander</text>
+<text x="34" y="172" font-size="55">Sharzhukov</text>
+</g>
+<text x="36" y="48" fill="#405E58" font-size="22" letter-spacing="2" font-family="monospace">SOFTWARE PORTFOLIO</text>
+</svg>
