@@ -30,12 +30,12 @@ I’m currently building [Tessera](https://github.com/Sharzhukov/Tessera), start
 
 **11 [public repositories](https://github.com/Sharzhukov?tab=repositories)** · **5 [followers](https://github.com/Sharzhukov?tab=followers)** · <sub>Snapshot: 9 Dec 2026</sub>
 
-<details>
-<summary>Contribution graph</summary>
-
 <p>
-<img src="https://raw.githubusercontent.com/Sharzhukov/Sharzhukov/output/github-snake.svg?v=burgundy#gh-light-mode-only" width="684" alt="Animated GitHub contribution graph">
-<img src="https://raw.githubusercontent.com/Sharzhukov/Sharzhukov/output/github-snake-dark.svg?v=burgundy#gh-dark-mode-only" width="684" alt="Animated GitHub contribution graph">
+<img src="https://raw.githubusercontent.com/Sharzhukov/Sharzhukov/activity-v2/contribution-city-light.svg#gh-light-mode-only" width="684" alt="Isometric contribution city: taller buildings indicate more GitHub activity that day.">
+<img src="https://raw.githubusercontent.com/Sharzhukov/Sharzhukov/activity-v2/contribution-city-dark.svg#gh-dark-mode-only" width="684" alt="Isometric contribution city: taller buildings indicate more GitHub activity that day.">
 </p>
 
-</details>
+<p>
+<img src="https://raw.githubusercontent.com/Sharzhukov/Sharzhukov/activity-v2/github-snake.svg#gh-light-mode-only" width="684" alt="Animated snake over the GitHub contribution calendar.">
+<img src="https://raw.githubusercontent.com/Sharzhukov/Sharzhukov/activity-v2/github-snake-dark.svg#gh-dark-mode-only" width="684" alt="Animated snake over the GitHub contribution calendar.">
+</p>
