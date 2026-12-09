@@ -4,8 +4,6 @@ I’m a university student with a background in physics and mathematics. I mostl
 
 Right now I’m building [Tessera](https://github.com/Sharzhukov/Tessera), starting with the parser and evaluator. [WithLand](https://github.com/Sharzhukov/WithLand) is where I experiment with colony simulation and graphical interfaces. I also use Rust for tools and simulations, and Swift for small macOS apps.
 
-Away from code, I’m studying Chinese at university.
-
 <p>
 <a href="https://t.me/sharzhukov#gh-light-mode-only"><img src="./assets/portfolio-links/telegram-light.svg#gh-light-mode-only" width="156" alt="Telegram"></a>
 <a href="https://t.me/sharzhukov#gh-dark-mode-only"><img src="./assets/portfolio-links/telegram-dark.svg#gh-dark-mode-only" width="156" alt="Telegram"></a>
