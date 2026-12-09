@@ -23,16 +23,10 @@ Away from code, I’m studying Chinese at university.
 ## Selected work
 
 <p>
-<a href="https://github.com/Sharzhukov/Tessera#gh-light-mode-only"><img src="./assets/portfolio-links/tessera-light.svg#gh-light-mode-only" width="336" alt="Tessera (C++ / CMake): Math expression engine"></a>
-<a href="https://github.com/Sharzhukov/Tessera#gh-dark-mode-only"><img src="./assets/portfolio-links/tessera-dark.svg#gh-dark-mode-only" width="336" alt="Tessera (C++ / CMake): Math expression engine"></a>
-<a href="https://github.com/Sharzhukov/WithLand#gh-light-mode-only"><img src="./assets/portfolio-links/withland-light.svg#gh-light-mode-only" width="336" alt="WithLand (C++ / raylib): Colony simulation prototype"></a>
-<a href="https://github.com/Sharzhukov/WithLand#gh-dark-mode-only"><img src="./assets/portfolio-links/withland-dark.svg#gh-dark-mode-only" width="336" alt="WithLand (C++ / raylib): Colony simulation prototype"></a>
-</p>
-<p>
-<a href="https://sharzhukov.com#gh-light-mode-only"><img src="./assets/portfolio-links/sharzhukov-light.svg#gh-light-mode-only" width="336" alt="Sharzhukov (Portfolio): Personal site and project notes"></a>
-<a href="https://sharzhukov.com#gh-dark-mode-only"><img src="./assets/portfolio-links/sharzhukov-dark.svg#gh-dark-mode-only" width="336" alt="Sharzhukov (Portfolio): Personal site and project notes"></a>
-<a href="https://clashcloud.dev#gh-light-mode-only"><img src="./assets/portfolio-links/clashcloud-light.svg#gh-light-mode-only" width="336" alt="ClashCloud (Platform): Software and documentation"></a>
-<a href="https://clashcloud.dev#gh-dark-mode-only"><img src="./assets/portfolio-links/clashcloud-dark.svg#gh-dark-mode-only" width="336" alt="ClashCloud (Platform): Software and documentation"></a>
+<a href="https://github.com/Sharzhukov/Tessera#gh-light-mode-only"><img src="./assets/featured/tessera-light.svg#gh-light-mode-only" width="336" alt="Tessera: Math expression engine. C++ and CMake."></a>
+<a href="https://github.com/Sharzhukov/Tessera#gh-dark-mode-only"><img src="./assets/featured/tessera-dark.svg#gh-dark-mode-only" width="336" alt="Tessera: Math expression engine. C++ and CMake."></a>
+<a href="https://github.com/Sharzhukov/WithLand#gh-light-mode-only"><img src="./assets/featured/withland-light.svg#gh-light-mode-only" width="336" alt="WithLand: Colony simulation prototype. C++ and raylib."></a>
+<a href="https://github.com/Sharzhukov/WithLand#gh-dark-mode-only"><img src="./assets/featured/withland-dark.svg#gh-dark-mode-only" width="336" alt="WithLand: Colony simulation prototype. C++ and raylib."></a>
 </p>
 
 ## GitHub activity
