@@ -2,7 +2,7 @@
 
 I’m a university student with a background in physics and mathematics. I mostly write C++ and like projects where I can turn a formula into something you can run or interact with.
 
-Right now I’m building [Tessera](https://github.com/Sharzhukov/Tessera), starting with the parser and evaluator. [WithLand](https://github.com/Sharzhukov/WithLand) is where I experiment with colony simulation and graphical interfaces. I also use Rust for tools and simulations, and Swift for small macOS apps.
+Right now I’m building [MathCloud](https://github.com/Sharzhukov/mathcloud), starting with the parser and evaluator. Experimenting with encryption algorithms in [RuneCloud API](https://github.com/Sharzhukov/RuneCloud-API). [WithLand](https://github.com/Sharzhukov/WithLand) is where I experiment with colony simulation and graphical interfaces. I also use Rust for tools and simulations, and Swift for small macOS apps.
 
 <p>
 <a href="https://t.me/sharzhukov#gh-light-mode-only"><img src="./assets/portfolio-links/telegram-light.svg#gh-light-mode-only" width="156" alt="Telegram"></a>
@@ -21,8 +21,8 @@ Right now I’m building [Tessera](https://github.com/Sharzhukov/Tessera), start
 ## Selected work
 
 <p>
-<a href="https://github.com/Sharzhukov/Tessera#gh-light-mode-only"><img src="./assets/featured/tessera-light.svg#gh-light-mode-only" width="336" alt="Tessera: Math expression engine. C++ and CMake."></a>
-<a href="https://github.com/Sharzhukov/Tessera#gh-dark-mode-only"><img src="./assets/featured/tessera-dark.svg#gh-dark-mode-only" width="336" alt="Tessera: Math expression engine. C++ and CMake."></a>
+<a href="https://github.com/Sharzhukov/mathcloud#gh-light-mode-only"><img src="./assets/featured/tessera-light.svg#gh-light-mode-only" width="336" alt="MathCloud: Math expression engine. C++ and CMake."></a>
+<a href="https://github.com/Sharzhukov/Tessera#gh-dark-mode-only"><img src="./assets/featured/tessera-dark.svg#gh-dark-mode-only" width="336" alt="MathCloud: Math expression engine. C++ and CMake."></a>
 <a href="https://github.com/Sharzhukov/WithLand#gh-light-mode-only"><img src="./assets/featured/withland-light.svg#gh-light-mode-only" width="336" alt="WithLand: Colony simulation prototype. C++ and raylib."></a>
 <a href="https://github.com/Sharzhukov/WithLand#gh-dark-mode-only"><img src="./assets/featured/withland-dark.svg#gh-dark-mode-only" width="336" alt="WithLand: Colony simulation prototype. C++ and raylib."></a>
 </p>
